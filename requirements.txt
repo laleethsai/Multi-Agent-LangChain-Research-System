@@ -1,0 +1,28 @@
+
+# Core LLM + LangChain ecosystem
+langchain==0.2.17
+langchain-core==0.2.43
+langchain-community==0.2.19
+langchain-openai==0.1.25
+
+# Frontend
+streamlit>=1.35.0,<2.0.0
+
+# Tavily Search Tool
+tavily-python>=0.3.0,<1.0.0
+
+# Web scraping
+beautifulsoup4>=4.12.3,<5.0.0
+readability-lxml>=0.8.1,<1.0.0
+trafilatura>=1.12.0,<3.0.0
+requests>=2.31.0,<3.0.0
+lxml>=5.0.0,<6.0.0
+
+# Environment variables
+python-dotenv>=1.0.0,<2.0.0
+
+# Logging / debugging
+rich>=13.7.0,<15.0.0
+
+# Dependency compatibility
+packaging>=23.2,<25.0
