@@ -1,4 +1,4 @@
-from src.tools.tools import web_search,scrape_url
+from src.pipelines.pipeline import run_research_pipeline
 
-res=web_search.invoke("What is the latest research on AI in music?")
-print(res)
+topic = "The impact of AI on the future of work"
+run_research_pipeline(topic)
